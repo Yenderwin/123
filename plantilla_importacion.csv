@@ -1,0 +1,4 @@
+Partida;Codigo;Descripcion;Unidad;Cantidad;PU;CantValuada
+1;1.01;Ejemplo: Demolición de tabiques;m2;100;150.00;100
+2;1.02;Ejemplo: Remoción de instalaciones;gl;1;5000.00;0.5
+3;2.01;Ejemplo: Excavación de fundaciones;m3;250;80.00;0
